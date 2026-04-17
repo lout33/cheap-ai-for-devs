@@ -1,0 +1,14 @@
+# Internal research workspace
+data/
+posts/
+
+# Local project notes
+LEADER.md
+SHARE-READY.md
+CONTRIBUTING.md
+findings.md
+progress.md
+task_plan.md
+
+# OS files
+.DS_Store
