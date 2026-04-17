@@ -1,89 +1,93 @@
 # Cheap AI for Devs
 
-Cheap, high-quality AI options for developers who burn a lot of tokens.
+Cheap AI for developers who run long coding sessions, agents, and real repo work.
 
-**Cheap is for throughput. Premium is for judgment.**
+**Cheap is for bounded work. Premium is for judgment under ambiguity.**
 
-This repo keeps the public output simple. The research workspace stays local and ignored. The public repo is just the conclusion.
+This repo is not a "best model" leaderboard.
 
-> Current snapshot: the calls below reflect research last refreshed on `2026-04-02`. Treat this as an opinionated verified snapshot, not a live pricing feed.
+It is an opinionated operating guide for keeping AI coding reliable and affordable.
 
-## 30-Second Answer
+The public repo stays simple. The research workspace stays local and ignored. The public output is the conclusion.
 
-| If you want... | Start here | Why |
-|---|---|---|
-| cheapest serious daily default | **DeepSeek V3.2** | strongest cheap throughput default in the current evidence set |
-| safer cheap-ish closed-model default | **OpenAI GPT-5.4 mini** | better ecosystem trust without jumping straight to premium pricing |
-| strongest under-covered value option | **Qwen** | real builder adoption across local and hosted workflows |
-| best speed-first open setup | **Groq + GPT-OSS** | strongest speed-per-dollar story for high-throughput work |
-| premium fallback for hard work | **Claude / Sonnet** or **OpenAI GPT-5.4 family** | premium value survives mostly at the trust and judgment layer |
-| startup credits worth checking first | **AWS Activate Founders** and **Google for Startups - Start** | most actionable starting points for generic founders |
-| biggest founder warning | **partner models inside a cloud UI are not automatically credit-covered** | coverage confusion is a bigger risk than approval friction |
+> Current snapshot:
+> - pricing and model conclusions last refreshed on `2026-04-02`
+> - workflow and Reddit reality-check last refreshed on `2026-04-16`
 
-## What Heavy Users Actually Do
+## 60-Second Operating Manual
 
-The strongest repeated pattern is not "one best model."
+| Situation | Default path | Add this | Escalate when |
+|---|---|---|---|
+| routine implementation from a clear plan | **DeepSeek V3.2** or **GPT-5.4 mini** | plan file, tests, and tight task scope | the work becomes ambiguous or cross-file risk rises |
+| long refactor or long agent session | cheap execution model | file-based memory like `CLAUDE.md`, `PLAN.md`, or a work log | compaction or drift starts erasing constraints |
+| debugging weird behavior | **Claude / Sonnet** or **GPT-5.4 family** | repro steps, failing test, and hard evidence | the model starts looping or the bug spans multiple systems |
+| code review or merge gate | AI as a first-pass filter | human review, diffs, and explicit pass/fail exits | business logic or integration risk is high |
+| latency-sensitive tooling | **Groq + GPT-OSS** | narrow scope and a fallback provider | speed is no longer worth the quality tradeoff |
+| retrieval-heavy app work | cheap orchestration model + **Voyage AI** | retrieval evals and narrow success criteria | synthesis quality becomes the main bottleneck |
+
+## What Devs Actually Need Right Now
+
+The strongest repeated need is not "find the one smartest cheap model."
 
 It is:
 
-- cheap workhorse by default
-- premium fallback when the task gets hard
-- specialist tool where needed
+- predictable cost and quota transparency
+- durable memory across long sessions
+- stronger verification because agents often look done before they are done
+- AI that fits diffs, debugging, tests, and review surfaces cleanly
+- help with delivery friction after code is generated
 
-That routing logic is usually better than trying to force one model to do everything.
+Broader dev communities also keep repeating a harder truth:
 
-## Best Default Stack Patterns
+**code generation is often no longer the main bottleneck**
 
-### Cheapest serious stack
+Review load, CI, acceptance criteria, release friction, and subtle bug cleanup still dominate.
 
-- use **DeepSeek V3.2** for routine implementation, chat, and agent execution
-- escalate to **GPT-5.4 mini** or **Claude** when the task becomes ambiguous or high-risk
+## The Workflow That Matches Reality
 
-### Safer cheap-ish closed stack
+The best default stack is usually a workflow, not a vendor.
 
-- use **GPT-5.4 mini** as the main workhorse
-- escalate to the broader **GPT-5.4 family** or **Claude** for final review and harder reasoning
+Use this pattern:
 
-### Speed-first open stack
+1. use a cheap default for bounded work
+2. externalize memory before the session gets messy
+3. force explicit verification exits
+4. pay premium only when judgment, debugging, or final review risk is high
 
-- use **Groq + GPT-OSS** when latency matters
-- use **Fireworks** or **OpenRouter** only when provider breadth or routing matters more than absolute simplicity
+In short:
 
-### Founder stack where credits matter
+`cheap/default for bounded work -> file-based memory -> explicit verification -> premium for ambiguity`
 
-- start with clearly documented first-party AWS or GCP paths
-- treat partner-model or marketplace billing as unsafe until verified
+That is closer to how serious users actually behave than the usual "best model" debate.
 
-## Top Picks Right Now
+## Hard Rules
 
-### Models / providers
+- a cheap model that yaps is not actually cheap
+- bigger context without persistent memory is still brittle
+- an agent saying "done" is not evidence
+- faster code generation can increase review burden
+- stable spend is a product feature
+- routing is normal; loyalty is not
 
-| Rank | Entry | Status | Why it matters right now |
-|---|---|---|---|
-| 1 | **DeepSeek V3.2** | **Proven** | strongest cheap serious default for throughput in the current evidence set |
-| 2 | **OpenAI GPT-5.4 mini** | **Proven** | best cheap-ish closed-model default when you want more ecosystem trust |
-| 3 | **Qwen** | **Rising** | strongest under-covered value-model candidate with real local and hosted usage signal |
-| 4 | **Groq + GPT-OSS** | **Rising** | strongest speed-per-dollar story for high-throughput workflows |
-| 5 | **Fireworks** | **Rising** | strong open-model platform choice when you want breadth in one place |
-| 6 | **OpenRouter** | **Rising** | fits the routing/fallback behavior real users keep describing |
-| 7 | **GLM** | **Rising** | credible value-model replacement candidate with real builder signal and cleaner pricing |
-| 8 | **MiniMax** | **Rising** | useful as a cheap throughput fallback for loops and repetitive sessions |
+## Current Picks By Job
 
-### Startup credits
-
-| Rank | Program | Status | Why it matters right now |
-|---|---|---|---|
-| 1 | **AWS Activate Founders** | **Proven** | lowest-friction starting point for many founders |
-| 2 | **Google for Startups - Start tier** | **Proven** | strong if your stack already fits GCP / Gemini / Vertex |
-| 3 | **Microsoft for Startups** | **Rising** | still worth pursuing for upside, despite friction risk |
-| 4 | **Azure startup credit offer** | **Proven** | practical early Azure entry point |
-| 5 | **Modal for Startups** | **Rising** | strong option if GPU-heavy workloads are core to the product |
+| Job | Start here | Why it earns the slot |
+|---|---|---|
+| cheapest serious execution default | **DeepSeek V3.2** | strongest cheap throughput default in the current evidence set |
+| safer cheap-ish closed workhorse | **OpenAI GPT-5.4 mini** | better ecosystem trust without jumping straight to premium pricing |
+| premium judgment fallback | **Claude / Sonnet** or **OpenAI GPT-5.4 family** | strongest fit for hard debugging, ambiguous work, and final review |
+| speed-first open stack | **Groq + GPT-OSS** | strongest speed-per-dollar story for latency-sensitive workflows |
+| broad open-model platform | **Fireworks** | strong option when one open-model provider matters more than one cheapest endpoint |
+| routing and fallback layer | **OpenRouter** | useful when portability and redundancy matter more than absolute simplicity |
+| under-covered value option | **Qwen** | strongest move-up candidate for developers who want a broader cheap-to-premium menu |
+| retrieval specialist | **Voyage AI** | best specialist choice here for embeddings and rerank-heavy workloads |
 
 ### Watchlist
 
-- **Gemma 4**: strong excitement, but not enough stable long-session use yet
-- **Kimi**: promising value candidate, but trust is still less stable than Qwen or GLM
-- **OpenAI for Startups**: important enough to monitor, but public value is still too unclear to rank highly
+- **GLM**: credible cautious-pilot value option, but ops and trust caveats still matter
+- **MiniMax**: useful cheap throughput fallback, but not yet a high-trust primary
+- **Kimi**: promising for agentic and long-context work, but still less trust-stable than the leaders above
+- **Gemma 4**: strong excitement, but not enough stable long-session developer evidence yet
 
 ## When Cheap Works Best
 
@@ -92,50 +96,62 @@ Cheap models are usually good enough when the work is:
 - clearly scoped
 - repetitive or verbose
 - easy to verify
-- low-risk enough to supervise cheaply
 - based on an already-good plan
+- low-risk enough to supervise cheaply
 
 This is where throughput wins.
 
-## When Premium Is Worth It
+## When Premium Earns Its Cost
 
-Premium spend usually survives for one reason: trust.
+Premium spend usually survives for one reason: trust under ambiguity.
 
-Heavier users still pay more when they need:
+Pay more when you need:
 
 - architecture decisions
 - hard debugging
 - ambiguous requests
 - safer multi-file refactors
-- final review and judgment calls
+- final review before shipping
+- better first-shot judgment when loops are expensive
 
 This is where judgment wins.
 
-## Startup Credits: The Real Trap
+## Failure Modes That Matter More Than Benchmark Bragging
 
-The most dangerous founder assumption is:
+- cheap but verbose models can erase their own price advantage
+- giant context windows still degrade if you do not externalize memory
+- AI code review can filter obvious issues, but it still misses what matters most without human context
+- tool quality is not only model quality; diff visibility, approvals, debugger fit, and workflow ergonomics matter too
+- fast code generation does not automatically reduce lead time if review and release are still the bottleneck
+- hidden quotas and pricing changes can force tool switching overnight
 
-> If it appears inside the cloud provider's AI product, my credits must cover it.
+## Startup Credits, Briefly
 
-That assumption repeatedly fails.
+Startup credits are useful, but they are not the center of gravity for serious developer workflows.
 
-Before treating credits as safe budget, verify:
+The main rules are:
 
-- whether the usage is first-party or partner / marketplace billed
-- whether the covered path is different from the convenient UI path
-- whether billing can appear later even if the dashboard looks safe at first
+- start with clearly documented first-party AWS or GCP paths
+- treat partner-model or marketplace billing as unsafe until verified
+- assume coverage boundaries matter more than headline credit amounts
 
-The main founder question is not just "how much credit do I get?"
+Best starting points for generic founders:
 
-It is **what is actually covered?**
+- **AWS Activate Founders**
+- **Google for Startups - Start tier**
+- **Microsoft for Startups**
 
-## What This Repo Believes
+Biggest founder warning:
 
-- the best setup is usually hybrid, not loyal
-- a cheap model that yaps is not actually cheap
-- token efficiency matters as much as token price
-- premium models survive because they sell trust, not just benchmark prestige
-- startup credits are only valuable if you understand coverage boundaries first
+**If a partner model appears inside a cloud UI, that does not mean your credits cover it.**
+
+## What This Repo Optimizes For
+
+- predictable spend over pretty sticker prices
+- durable workflow memory over context-window marketing
+- verification over blind autonomy
+- routing discipline over model loyalty
+- delivery reality over benchmark theater
 
 ## How These Calls Were Made
 
@@ -146,25 +162,33 @@ This snapshot combines four evidence layers:
 3. Reddit and X usage patterns
 4. editorial judgment
 
-Social signal is useful for routing behavior, trust concerns, subscription fatigue, and billing pain.
+The workflow framing now weights Reddit more heavily because it surfaces the pain that actually changes tool choice:
 
-It is **not** the source of truth for pricing or official credit amounts.
+- quota pain
+- compaction drift
+- review burden
+- debugging friction
+- delivery bottlenecks after codegen
+
+Social signal is useful for workflow reality.
+
+It is **not** the source of truth for pricing or official credit coverage.
 
 ## Why This Repo Exists
 
-Most AI lists are too shallow.
+Most AI lists still stop too early.
 
-They usually stop at one of these:
+They usually give you one of these:
 
 - price tables
-- free credits
 - benchmark rankings
-- startup perk directories
+- startup perk lists
+- vague "best model" recommendations
 
 That is not enough.
 
 The better question is:
 
-**What do serious users actually choose when they care about both cost and output quality?**
+**What is the cheapest reliable operating mode for this class of work?**
 
-If the snapshot is stale or wrong, open an issue or PR with the official source or the exact evidence that changes the call.
+If this snapshot is stale or wrong, open an issue or PR with the official source or the exact evidence that changes the call.
